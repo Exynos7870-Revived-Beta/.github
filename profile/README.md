@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="#about">About</a> •
-  <a href="#features">Features</a> •
   <a href="#supported-devices">Supported Devices</a> •
   <a href="#core-repositories">Repositories</a> •
   <a href="#kernel">Kernel</a> •
@@ -29,17 +28,6 @@
 ## About
 
 Exynos 7870 Revived is an active community organization dedicated to reviving, maintaining, and updating smartphones powered by the Samsung Exynos 7870 SoC. We develop and distribute clean LineageOS 19.1 (Android 12L) ROMs, our custom ZephyrKernel, updated vendor HALs, and an automated OTA update network.
-
----
-
-## Features
-
-- **Unified LineageOS 19.1 Base**: Single shared codebase across all Exynos 7870 devices with consolidated common device and vendor trees.
-- **Open-Source Audio (OSS HAL)**: Native OSS audio HAL implementation with custom mixer path routing for clean voice calls, media, and VoIP playback.
-- **ZephyrKernel**: Custom Linux 3.18 kernel optimized specifically for Exynos 7870 with DTS alignments, camera driver fixes, and micro-USB OTG fallback support.
-- **Updated VINTF & HAL Fragments**: Clean Treble compatibility layers resolving HIDL and HAL version conflicts.
-- **Built-In OTA Updater**: Direct integration with LineageOS Updater application for seamless over-the-air updates.
-- **Turnkey Local Manifests**: Modular XML manifests allowing full-tree synchronization with a single command.
 
 ---
 
@@ -140,8 +128,4 @@ If our work keeps your device running and you would like to support ongoing deve
 - **Telegram**: [@batuhantrkgl](https://t.me/batuhantrkgl)
 - **Donations**: [buymeacoffee.com/batuhantrkgl](https://buymeacoffee.com/batuhantrkgl)
 
----
 
-<div align="center">
-  <sub>Maintained by <a href="https://github.com/batuhantrkgl">Batuhan Türkoğlu</a> and the Exynos 7870 Revived Team</sub>
-</div>

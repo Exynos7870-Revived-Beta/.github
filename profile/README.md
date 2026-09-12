@@ -71,6 +71,7 @@ Every device has dedicated device and vendor trees tracking our unified `lineage
 | **[hardware_samsung](https://github.com/Exynos7870-Revived-Beta/android_hardware_samsung)** | Samsung HAL interfaces, RIL interfaces, and USB controllers | `lineage-19.1` |
 | **[Local Manifests](https://github.com/Exynos7870-Revived-Beta/android_manifest_samsung_universal7870-common)** | Local manifest files for all supported devices | `lineage-19.1` |
 | **[OTA](https://github.com/Exynos7870-Revived-Beta/OTA)** | Device update metadata feeds for LineageOS Updater | `main` |
+| **[Patches](https://github.com/Exynos7870-Revived-Beta/Patches)** | LineageOS 19.1 platform, framework, and HAL patches | `lineage-19.1` |
 | **[Releases](https://github.com/Exynos7870-Revived-Beta/Releases)** | Pre-compiled ROM zip archives and recovery images | Main |
 
 ---
